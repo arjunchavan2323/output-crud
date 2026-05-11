@@ -1,0 +1,19 @@
+<div class="card">
+    <div class="card-body">
+        <ul class="list-group">
+    <li class="list-group-item d-flex justify-content-between" *ngFor="let todo of getTodos">
+      <span>
+          {{todo.TodoItem}}
+      </span>
+      <div >
+        <button class="mr-3"  mat-mini-fab color="primary" (click)="oneditbtn(todo)">
+            <mat-icon>edit</mat-icon>
+        </button>
+        <button mat-mini-fab color="warn" (click)="onremove(todo.TodoId)">
+           <mat-icon>delete</mat-icon>
+        </button>
+      </div>
+    </li>
+</ul>
+    </div>
+</div>
